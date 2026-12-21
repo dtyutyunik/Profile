@@ -70,6 +70,19 @@ export const WORLD_DESTINATIONS = [
     camera: [7, 5, 11],
     target: [4.1, 1.2, 3.7],
   },
+  {
+    id: "games",
+    navLabel: "Games",
+    title: "Game Dev Arcade",
+    kicker: "Indie games · design + development",
+    summary:
+      "Where I design and build games. Treasure Hunter: One More Shore is a pixel-art beachcombing adventure for desktop, iPhone and iPad, with Android on the way.",
+    position: [7, 0, 0.7],
+    pinHeight: 3.1,
+    pinOffset: [0.7, 1.1],
+    camera: [11, 5.5, 7],
+    target: [7, 1.2, 0.7],
+  },
 ];
 
 export const OVERVIEW_CAMERA = {

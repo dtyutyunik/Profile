@@ -9,6 +9,7 @@ import CareerReel from "./components/CareerReel";
 import ShowcasePanel from "./components/ShowcasePanel";
 import WorkshopDock from "./components/WorkshopDock";
 import PublisherShelf from "./components/PublisherShelf";
+import GameStudio from "./components/GameStudio";
 import PortfolioWorld from "./world/PortfolioWorld";
 import { CAREER_METRICS, WORLD_DESTINATIONS } from "./data/worldData";
 import { WORKSHOP_PROJECTS } from "./data/workshopProjects";
@@ -77,7 +78,7 @@ function App() {
         >
           <span className="brand-mark">dt.</span>
           <span>
-            Dmitriy Tyutyunik<small>ENGINEER · EXPLORER · AUTHOR</small>
+            Dmitriy Tyutyunik<small>ENGINEER · EXPLORER · AUTHOR · GAME DEV</small>
           </span>
         </button>
       </header>
@@ -148,6 +149,7 @@ function App() {
       {activeDestination === "publisher" && (
         <PublisherShelf books={PUBLISHED_BOOKS} />
       )}
+      {activeDestination === "games" && <GameStudio />}
 
       <ProjectPanel
         project={
@@ -163,7 +165,7 @@ function App() {
       <DetailPanel
         destination={
           activeProject ||
-          ["cinema", "traveler", "publisher"].includes(activeDestination)
+          ["cinema", "traveler", "publisher", "games"].includes(activeDestination)
             ? null
             : activeData
         }
@@ -204,7 +206,7 @@ function App() {
       </div>
       <div className="world-hint">
         {activeDestination === "home"
-          ? "Four places. One ongoing story. Pick a destination."
+          ? "Five places. One ongoing story. Pick a destination."
           : "Explore another place using the navigation."}
       </div>
       {!ready && (

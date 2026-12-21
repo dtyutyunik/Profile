@@ -55,7 +55,9 @@ export default function StaticWorld({
       (item) => home || item.id === activeDestination,
     ).map((item) => {
       const p = new THREE.Vector3(...item.position);
-      p.y += item.id === "cinema" ? 4.1 : 3.8;
+      p.y += item.pinHeight ?? (item.id === "cinema" ? 4.1 : 3.8);
+      p.x += item.pinOffset?.[0] ?? 0;
+      p.z += item.pinOffset?.[1] ?? 0;
       p.project(camera);
       return {
         ...item,

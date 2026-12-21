@@ -182,3 +182,25 @@ test("AI highlights open project details while career acts have no project CTA",
     within(screen.getByRole("region", { name: "Career story" })).queryByRole("button", { name: /explore/i }),
   ).not.toBeInTheDocument();
 });
+
+test("games destination links the game page, its demo and its policies", () => {
+  render(<App />);
+  const nav = screen.getByRole("navigation", { name: /quick navigation/i });
+  fireEvent.click(within(nav).getByRole("button", { name: /^games$/i }));
+  const studio = screen.getByRole("region", { name: /^games$/i });
+  expect(
+    within(studio).getByRole("heading", { name: /treasure hunter: one more shore/i }),
+  ).toBeInTheDocument();
+  expect(
+    within(studio).getByRole("link", { name: /visit the game page/i }),
+  ).toHaveAttribute("href", "/games/treasure-hunter/");
+  expect(
+    within(studio).getByRole("link", { name: /itch\.io/i }),
+  ).toHaveAttribute("href", "https://dtyutyunik.itch.io/treasure-hunter-one-more-shore");
+  const legal = within(studio).getByRole("navigation", { name: /game policies/i });
+  expect(within(legal).getByRole("link", { name: /privacy/i })).toHaveAttribute(
+    "href",
+    "/games/treasure-hunter/privacy/",
+  );
+  expect(within(legal).getAllByRole("link")).toHaveLength(3);
+});

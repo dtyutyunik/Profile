@@ -5,18 +5,21 @@ import {
   buildWorkshop,
   buildPublisher,
   buildTraveler,
+  buildArcade,
 } from "./diorama/architecture";
 const BUILDERS = {
   cinema: buildCinema,
   workshop: buildWorkshop,
   publisher: buildPublisher,
   traveler: buildTraveler,
+  games: buildArcade,
 };
 const NUMBERS = {
   cinema: "01",
   workshop: "02",
   traveler: "03",
   publisher: "04",
+  games: "05",
 };
 export default function Destination({
   destination,
@@ -45,7 +48,11 @@ export default function Destination({
       {(overview || selected) && (
         <Html
           center
-          position={[0, destination.id === "cinema" ? 4.1 : 3.8, 0]}
+          position={[
+            destination.pinOffset?.[0] ?? 0,
+            destination.pinHeight ?? (destination.id === "cinema" ? 4.1 : 3.8),
+            destination.pinOffset?.[1] ?? 0,
+          ]}
           zIndexRange={[8, 2]}
         >
           <button

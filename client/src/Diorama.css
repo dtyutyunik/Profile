@@ -1302,3 +1302,119 @@
   .site-masthead button > span:last-child { font-size: 11px; }
   .social-links a { font-size: 10px; }
 }
+
+/* Game Dev Arcade: one featured game card, platform status, policy links. */
+.game-studio__cover {
+  display: block;
+  overflow: hidden;
+  border-radius: 8px;
+  border: 1px solid rgba(244, 201, 121, 0.35);
+  background: #0f1a17;
+  aspect-ratio: 16 / 9;
+}
+.game-studio__cover img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 220ms ease;
+}
+.game-studio__cover:hover img,
+.game-studio__cover:focus-visible img {
+  transform: scale(1.03);
+}
+.game-studio h3 {
+  margin: 0.8rem 0 0;
+  font-family: Georgia, serif;
+  font-size: 1.15rem;
+  font-weight: 400;
+  line-height: 1.2;
+  color: #fff8e8;
+}
+.game-studio__tagline {
+  margin: 0.35rem 0 0;
+  color: #f4c979;
+  font-size: 0.74rem;
+  font-weight: 650;
+  line-height: 1.45;
+}
+.game-studio__text {
+  margin: 0.45rem 0 0;
+  color: rgba(255, 248, 232, 0.82);
+  font-size: 0.72rem;
+  line-height: 1.6;
+}
+.game-studio__platforms {
+  list-style: none;
+  margin: 0.75rem 0 0.85rem;
+  padding: 0;
+  display: grid;
+  gap: 0.3rem;
+}
+.game-studio__platforms li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 36px;
+  padding: 0.35rem 0.65rem;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.07);
+  font-size: 0.7rem;
+}
+.game-studio__platforms b {
+  color: #fff8e8;
+  font-weight: 700;
+}
+.game-studio__platforms span {
+  color: rgba(255, 248, 232, 0.75);
+}
+.game-studio__platforms a {
+  color: #f4c979;
+  font-weight: 700;
+  text-decoration: none;
+}
+.game-studio__platforms a:hover {
+  text-decoration: underline;
+}
+.game-studio__cta {
+  text-decoration: none;
+  margin-bottom: 0.4rem;
+}
+.game-studio__legal {
+  display: flex;
+  gap: 0.35rem;
+  flex-wrap: wrap;
+}
+.game-studio__legal a {
+  min-height: 36px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  background: rgba(244, 201, 121, 0.12);
+  color: #f4c979;
+  font-size: 0.7rem;
+  text-decoration: none;
+}
+.game-studio__legal a:hover {
+  background: rgba(244, 201, 121, 0.22);
+}
+@media (min-width: 761px) {
+  .game-studio {
+    width: 24rem;
+  }
+}
+@media (max-width: 760px) {
+  .game-studio__text {
+    display: none;
+  }
+  .game-studio__cover {
+    aspect-ratio: 16 / 7;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .game-studio__cover img {
+    transition: none;
+  }
+}

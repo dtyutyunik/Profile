@@ -448,3 +448,121 @@ export function buildTraveler() {
   lamp(b, -1.9, 1.12);
   return b.finish("Traveler Overlook");
 }
+export function buildArcade() {
+  // Boardwalk game arcade: striped beach shack, marquee, cabinet, chest and detector.
+  const b = new Builder();
+  const sand = "#dcc48f",
+    stripe = "#5b9690",
+    screen = "#8fe0cf";
+  b.cyl([0.15, 0.03, 0.15], 1.95, 2.05, 0.06, sand, 36);
+  // Raised boardwalk deck with alternating planks and posts.
+  for (let i = 0; i < 14; i++)
+    b.box(
+      [-1.36 + i * 0.2, 0.2, 0.35],
+      [0.185, 0.07, 2.35],
+      i % 3 ? "#ad8556" : "#c39e68",
+    );
+  for (let x of [-1.35, 1.35])
+    for (let z of [-0.75, 1.45]) b.box([x, 0.09, z], [0.12, 0.2, 0.12], C.wood);
+  // Shack body with teal and cream vertical siding.
+  b.box([0, 1.0, -0.25], [2.2, 1.55, 1.4], C.cream);
+  for (let i = 0; i < 11; i++)
+    b.box(
+      [-1.0 + i * 0.2, 1.0, 0.46],
+      [0.1, 1.55, 0.03],
+      i % 2 ? C.cream : stripe,
+    );
+  b.box([0, 1.82, 0.47], [2.32, 0.12, 0.08], C.wood);
+  roof(b, 0, 1.86, -0.25, 2.55, 1.75, 0.62, C.terracotta);
+  // Wide service window with a glowing interior and counter.
+  b.box([0.42, 1.12, 0.49], [1.05, 0.62, 0.04], C.wood);
+  b.box([0.42, 1.12, 0.51], [0.93, 0.5, 0.02], C.light, [0, 0, 0], "glow");
+  b.box([0.42, 0.78, 0.62], [1.15, 0.07, 0.3], C.trim);
+  for (let i = 0; i < 4; i++)
+    b.box(
+      [0.06 + i * 0.24, 1.1, 0.53],
+      [0.16, 0.22, 0.02],
+      ["#d9927f", "#eec381", "#8fe0cf", "#c58951"][i],
+      [0, 0, 0],
+      "glow",
+    );
+  // Door.
+  b.box([-0.68, 0.86, 0.5], [0.48, 1.0, 0.05], C.teal);
+  b.box([-0.68, 1.12, 0.53], [0.32, 0.3, 0.02], C.light, [0, 0, 0], "glow");
+  b.ball([-0.52, 0.8, 0.55], [0.03, 0.03, 0.03], C.gold);
+  awning(b, 0.42, 1.62, 0.86, 1.25, C.terracotta);
+  // Marquee on posts with bulbs.
+  for (let x of [-0.95, 0.95])
+    b.line([x, 2.0, 0.42], [x, 2.75, 0.42], 0.035, C.dark);
+  b.box([0, 2.62, 0.4], [2.05, 0.52, 0.08], C.dark);
+  b.sign("ARCADE", [0, 2.62, 0.45], 1.86, 0.4, "#283a38", "#ffce79", [0, 0, 0], "GAMES · BEACHES · TREASURE");
+  for (let i = 0; i < 12; i++) {
+    const x = -0.98 + i * 0.178;
+    b.ball([x, 2.9, 0.44], [0.04, 0.04, 0.04], C.light);
+    b.ball([x, 2.34, 0.44], [0.04, 0.04, 0.04], C.light);
+  }
+  // Retro arcade cabinet on the boardwalk.
+  b.box([1.35, 0.78, 0.9], [0.42, 1.1, 0.42], "#384b43");
+  b.box([1.35, 1.18, 1.09], [0.3, 0.26, 0.02], screen, [-0.18, 0, 0], "glow");
+  b.box([1.35, 1.42, 1.06], [0.4, 0.12, 0.05], C.light, [0, 0, 0], "glow");
+  b.box([1.35, 0.92, 1.18], [0.4, 0.06, 0.22], C.dark, [0.35, 0, 0]);
+  b.ball([1.27, 0.97, 1.21], [0.035, 0.035, 0.035], "#d9927f");
+  b.ball([1.42, 0.97, 1.21], [0.03, 0.03, 0.03], C.gold);
+  // Treasure chest spilling gold, beside the steps.
+  b.box([-1.05, 0.36, 1.12], [0.52, 0.28, 0.34], C.wood);
+  b.box([-1.05, 0.36, 1.295], [0.54, 0.05, 0.02], C.gold);
+  b.box([-1.05, 0.62, 0.98], [0.52, 0.08, 0.34], C.wood, [-0.9, 0, 0]);
+  b.ball([-1.05, 0.52, 1.12], [0.2, 0.06, 0.13], C.gold, true);
+  for (let i = 0; i < 5; i++)
+    b.cyl(
+      [-0.7 + i * 0.07, 0.26, 1.35 + (i % 2) * 0.08],
+      0.05,
+      0.05,
+      0.015,
+      C.gold,
+      10,
+      [0.2 * i, 0, 0.3],
+      "metal",
+    );
+  // Metal detector leaning on the shack, coil on the sand.
+  b.line([-1.3, 0.33, 0.55], [-1.12, 1.25, 0.52], 0.022, C.dark);
+  b.cyl([-1.33, 0.27, 0.6], 0.15, 0.15, 0.03, C.dark, 16, [0.2, 0, 0.1]);
+  b.box([-1.15, 1.05, 0.53], [0.09, 0.07, 0.06], C.gold);
+  // Steps down to the sand.
+  for (let i = 0; i < 2; i++)
+    b.box([0.42, 0.08 + i * 0.07, 1.65 - i * 0.14], [0.9, 0.07, 0.2], "#c39e68");
+  // Palm tree behind the shack.
+  let px = 1.45,
+    py = 0,
+    pz = -0.9;
+  for (let i = 0; i < 8; i++) {
+    const nx = px + 0.045 * i,
+      ny = py + 0.36;
+    b.line([px, py, pz], [nx, ny, pz], 0.075 - i * 0.004, i % 2 ? C.wood : "#9a6a44");
+    px = nx;
+    py = ny;
+  }
+  for (let i = 0; i < 7; i++) {
+    const a = (i * Math.PI * 2) / 7;
+    b.line(
+      [px, py, pz],
+      [px + Math.cos(a) * 0.75, py - 0.32, pz + Math.sin(a) * 0.75],
+      0.06,
+      i % 2 ? "#647d4c" : "#4f6f45",
+    );
+    b.ball(
+      [px + Math.cos(a) * 0.5, py - 0.12, pz + Math.sin(a) * 0.5],
+      [0.34, 0.06, 0.16],
+      i % 2 ? "#6f8a4e" : "#58784a",
+      true,
+    );
+  }
+  b.ball([px, py - 0.1, pz], [0.09, 0.09, 0.09], "#7a5a36");
+  // Beach umbrella and surfboard.
+  b.line([-1.75, 0, -0.1], [-1.75, 1.35, -0.1], 0.025, C.trim);
+  b.cyl([-1.75, 1.35, -0.1], 0.02, 0.62, 0.26, "#d9927f", 8);
+  b.box([1.25, 0.75, -0.95], [0.32, 1.3, 0.06], "#eec381", [0.12, 0.4, 0.1]);
+  b.box([1.25, 0.75, -0.91], [0.05, 1.2, 0.02], C.terracotta, [0.12, 0.4, 0.1]);
+  lamp(b, 1.75, 1.35);
+  return b.finish("Game Dev Arcade");
+}
