@@ -5,7 +5,9 @@
     "kind": "Butcher shop",
     "area": "Brighton Beach",
     "signature": "Interactive beef cut chart: tap a section to see the cut, its Russian name and a call button.",
-    "generic": "Butcher shop"
+    "generic": "Butcher shop",
+    "accent": "#c8102e",
+    "category": "food"
   },
   {
     "slug": "wireless-deal-phone-repair",
@@ -13,7 +15,9 @@
     "kind": "Phone repair",
     "area": "Sheepshead Bay",
     "signature": "A phone comes apart on the repair bench as you scroll, one problem per step.",
-    "generic": "Phone repair shop"
+    "generic": "Phone repair shop",
+    "accent": "#1f50b9",
+    "category": "repair"
   },
   {
     "slug": "jr-island-meat-market",
@@ -21,7 +25,9 @@
     "kind": "Butcher and grocery",
     "area": "Coney Island",
     "signature": "Opens on a steel roll-up gate with a live open or closed plate, then rolls up to the counter.",
-    "generic": "Butcher and grocery"
+    "generic": "Butcher and grocery",
+    "accent": "#1a9e96",
+    "category": "food"
   },
   {
     "slug": "lolita-flowers",
@@ -29,7 +35,9 @@
     "kind": "Florist",
     "area": "Brighton Beach",
     "signature": "Build-a-bouquet: tap flowers and they fly into a kraft-paper wrap, ready to read out on the phone.",
-    "generic": "Florist"
+    "generic": "Florist",
+    "accent": "#d0123a",
+    "category": "shops"
   },
   {
     "slug": "berikoni-georgian-bakery",
@@ -37,7 +45,9 @@
     "kind": "Bakery",
     "area": "Brighton Beach",
     "signature": "Photos framed in a brick oven arch, plus a scroll scene of how a khachapuri comes together.",
-    "generic": "Georgian bakery"
+    "generic": "Georgian bakery",
+    "accent": "#a23a50",
+    "category": "food"
   },
   {
     "slug": "terra-plumbing-supply",
@@ -45,7 +55,9 @@
     "kind": "Trade supply",
     "area": "Sheepshead Bay",
     "signature": "A copper pipe run built in three.js that you can take apart and send water through.",
-    "generic": "Plumbing and electrical supply"
+    "generic": "Plumbing and electrical supply",
+    "accent": "#e8b90f",
+    "category": "repair"
   },
   {
     "slug": "shaikhs-place",
@@ -53,7 +65,9 @@
     "kind": "Donut shop",
     "area": "Avenue U",
     "signature": "Fill a box of a dozen from a donut case, with an order summary to read out when you call.",
-    "generic": "24-hour donut shop"
+    "generic": "24-hour donut shop",
+    "accent": "#e0442a",
+    "category": "food"
   },
   {
     "slug": "barbers-shoppe",
@@ -61,7 +75,9 @@
     "kind": "Barber supply",
     "area": "Sheepshead Bay",
     "signature": "A pegboard tool wall: tap a tool and it lifts off its hook into an ask-if-it's-in-stock card.",
-    "generic": "Barber supply shop"
+    "generic": "Barber supply shop",
+    "accent": "#d8202f",
+    "category": "beauty"
   },
   {
     "slug": "zenisha-nails-spa",
@@ -69,7 +85,9 @@
     "kind": "Nail salon",
     "area": "Sheepshead Bay",
     "signature": "Try a shade: the nails in a real photo repaint in the color and finish you pick.",
-    "generic": "Nail salon"
+    "generic": "Nail salon",
+    "accent": "#9b2348",
+    "category": "beauty"
   },
   {
     "slug": "royal-seafood",
@@ -77,7 +95,9 @@
     "kind": "Fish market",
     "area": "Brighton Beach",
     "signature": "A seafood counter on crushed ice where each item lifts and shows a chalk tag.",
-    "generic": "Fish market"
+    "generic": "Fish market",
+    "accent": "#1240a8",
+    "category": "food"
   },
   {
     "slug": "sheepshead-bay-wireless",
@@ -85,7 +105,9 @@
     "kind": "Phone repair",
     "area": "Sheepshead Bay",
     "signature": "A 3D phone that opens toward the screen, battery or port, plus a before and after slider.",
-    "generic": "Phone and tablet repair"
+    "generic": "Phone and tablet repair",
+    "accent": "#1e63c6",
+    "category": "repair"
   },
   {
     "slug": "vladimirs-hair-salon",
@@ -93,7 +115,9 @@
     "kind": "Hair salon",
     "area": "Brighton Beach",
     "signature": "A before and after hair slider in an arched frame, with an English and Russian switch.",
-    "generic": "Hair salon"
+    "generic": "Hair salon",
+    "accent": "#1f6b52",
+    "category": "beauty"
   },
   {
     "slug": "nuki-salon-spa",
@@ -101,7 +125,9 @@
     "kind": "Salon and spa",
     "area": "Sheepshead Bay",
     "signature": "Choose your moment: the full-screen photo cross-fades to the treatment you pick.",
-    "generic": "Salon and spa"
+    "generic": "Salon and spa",
+    "accent": "#c9a15d",
+    "category": "beauty"
   },
   {
     "slug": "magic-corsets-lingerie",
@@ -109,7 +135,9 @@
     "kind": "Lingerie boutique",
     "area": "Brighton Beach",
     "signature": "A fan of fabric swatches that changes the whole page backdrop.",
-    "generic": "Lingerie boutique"
+    "generic": "Lingerie boutique",
+    "accent": "#a8162a",
+    "category": "shops"
   },
   {
     "slug": "marina-clothing",
@@ -117,6 +145,8 @@
     "kind": "Evening wear",
     "area": "Sheepshead Bay",
     "signature": "A clothing rack you can slide through, dress by dress.",
-    "generic": "Evening wear boutique"
+    "generic": "Evening wear boutique",
+    "accent": "#d6156e",
+    "category": "shops"
   }
 ]
