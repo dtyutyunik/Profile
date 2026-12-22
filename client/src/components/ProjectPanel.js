@@ -3,6 +3,7 @@ function ProjectPanel({ project, onClose }) {
   const href =
     project.href ||
     `mailto:dmitriy.tyutyunik@gmail.com?subject=${encodeURIComponent(`Let's discuss ${project.title}`)}`;
+  const external = Boolean(project.href && /^https?:/.test(project.href));
   return (
     <aside className="project-panel" aria-live="polite">
       <button
@@ -19,8 +20,8 @@ function ProjectPanel({ project, onClose }) {
       <div className="project-panel__actions">
         <a
           href={href}
-          target={project.href ? "_blank" : undefined}
-          rel={project.href ? "noreferrer" : undefined}
+          target={external ? "_blank" : undefined}
+          rel={external ? "noreferrer" : undefined}
         >
           {project.linkLabel}
         </a>

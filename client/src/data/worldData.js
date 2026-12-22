@@ -41,9 +41,9 @@ export const WORLD_DESTINATIONS = [
     id: "workshop",
     navLabel: "Workshop",
     title: "Tinkerer Workshop",
-    kicker: "Production AI + independent products",
+    kicker: "Production AI, products + web design",
     summary:
-      "Explore the OpenAI classifier, custom MCP tooling, and independent products. Visit ReliveInColor or get in touch to discuss how the internal systems work.",
+      "Explore the OpenAI classifier, custom MCP tooling, independent products, and websites designed around local businesses. Visit ReliveInColor or get in touch to discuss how the internal systems work.",
     position: [-0.8, 0, -0.8],
     camera: [-7, 6.5, 11],
     target: [-0.8, 1.1, -0.8],
