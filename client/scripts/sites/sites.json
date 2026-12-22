@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "imperial-meat-market",
+    "name": "Imperial Meat Market",
+    "kind": "Butcher shop",
+    "area": "Brighton Beach",
+    "signature": "Interactive beef cut chart: tap a section to see the cut, its Russian name and a call button.",
+    "generic": "Butcher shop"
+  },
+  {
+    "slug": "wireless-deal-phone-repair",
+    "name": "Wireless Deal Phone Repair",
+    "kind": "Phone repair",
+    "area": "Sheepshead Bay",
+    "signature": "A phone comes apart on the repair bench as you scroll, one problem per step.",
+    "generic": "Phone repair shop"
+  },
+  {
+    "slug": "jr-island-meat-market",
+    "name": "JR Island Meat Market",
+    "kind": "Butcher and grocery",
+    "area": "Coney Island",
+    "signature": "Opens on a steel roll-up gate with a live open or closed plate, then rolls up to the counter.",
+    "generic": "Butcher and grocery"
+  },
+  {
+    "slug": "lolita-flowers",
+    "name": "Lolita Flowers",
+    "kind": "Florist",
+    "area": "Brighton Beach",
+    "signature": "Build-a-bouquet: tap flowers and they fly into a kraft-paper wrap, ready to read out on the phone.",
+    "generic": "Florist"
+  },
+  {
+    "slug": "berikoni-georgian-bakery",
+    "name": "Berikoni Georgian Bakery",
+    "kind": "Bakery",
+    "area": "Brighton Beach",
+    "signature": "Photos framed in a brick oven arch, plus a scroll scene of how a khachapuri comes together.",
+    "generic": "Georgian bakery"
+  },
+  {
+    "slug": "terra-plumbing-supply",
+    "name": "Terra Plumbing and Electrical Supply",
+    "kind": "Trade supply",
+    "area": "Sheepshead Bay",
+    "signature": "A copper pipe run built in three.js that you can take apart and send water through.",
+    "generic": "Plumbing and electrical supply"
+  },
+  {
+    "slug": "shaikhs-place",
+    "name": "Shaikh's Place",
+    "kind": "Donut shop",
+    "area": "Avenue U",
+    "signature": "Fill a box of a dozen from a donut case, with an order summary to read out when you call.",
+    "generic": "24-hour donut shop"
+  },
+  {
+    "slug": "barbers-shoppe",
+    "name": "Barbers Shoppe",
+    "kind": "Barber supply",
+    "area": "Sheepshead Bay",
+    "signature": "A pegboard tool wall: tap a tool and it lifts off its hook into an ask-if-it's-in-stock card.",
+    "generic": "Barber supply shop"
+  },
+  {
+    "slug": "zenisha-nails-spa",
+    "name": "Zenisha Nails Spa",
+    "kind": "Nail salon",
+    "area": "Sheepshead Bay",
+    "signature": "Try a shade: the nails in a real photo repaint in the color and finish you pick.",
+    "generic": "Nail salon"
+  },
+  {
+    "slug": "royal-seafood",
+    "name": "Royal Seafood",
+    "kind": "Fish market",
+    "area": "Brighton Beach",
+    "signature": "A seafood counter on crushed ice where each item lifts and shows a chalk tag.",
+    "generic": "Fish market"
+  },
+  {
+    "slug": "sheepshead-bay-wireless",
+    "name": "Sheepshead Bay Wireless",
+    "kind": "Phone repair",
+    "area": "Sheepshead Bay",
+    "signature": "A 3D phone that opens toward the screen, battery or port, plus a before and after slider.",
+    "generic": "Phone and tablet repair"
+  },
+  {
+    "slug": "vladimirs-hair-salon",
+    "name": "Vladimir's Hair Salon",
+    "kind": "Hair salon",
+    "area": "Brighton Beach",
+    "signature": "A before and after hair slider in an arched frame, with an English and Russian switch.",
+    "generic": "Hair salon"
+  },
+  {
+    "slug": "nuki-salon-spa",
+    "name": "Nuki Salon & Spa",
+    "kind": "Salon and spa",
+    "area": "Sheepshead Bay",
+    "signature": "Choose your moment: the full-screen photo cross-fades to the treatment you pick.",
+    "generic": "Salon and spa"
+  },
+  {
+    "slug": "magic-corsets-lingerie",
+    "name": "Magic Corsets & Lingerie",
+    "kind": "Lingerie boutique",
+    "area": "Brighton Beach",
+    "signature": "A fan of fabric swatches that changes the whole page backdrop.",
+    "generic": "Lingerie boutique"
+  },
+  {
+    "slug": "marina-clothing",
+    "name": "Marina Clothing",
+    "kind": "Evening wear",
+    "area": "Sheepshead Bay",
+    "signature": "A clothing rack you can slide through, dress by dress.",
+    "generic": "Evening wear boutique"
+  }
+]
