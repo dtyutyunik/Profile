@@ -1,4 +1,4 @@
-"""Generate the /sites/ concept portfolio page. Usage: gen_sites.py OUT_HTML [--anon]"""
+"""Generate the /sites/ portfolio page. Usage: gen_sites.py OUT_HTML [--anon]"""
 import sys, html
 
 ANON = "--anon" in sys.argv
@@ -74,14 +74,14 @@ page = f"""<!DOCTYPE html>
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>Website design for Brooklyn small businesses — Dmitriy Tyutyunik</title>
-  <meta name="description" content="One-page websites designed and built by Dmitriy Tyutyunik around Brooklyn small businesses: butchers, florists, salons, repair shops and more." />
+  <title>Website design for small businesses | Dmitriy Tyutyunik</title>
+  <meta name="description" content="One-page websites designed and built by Dmitriy Tyutyunik around local small businesses: butchers, florists, salons, repair shops and more." />
   <meta name="robots" content="noindex, follow" />
   <meta name="theme-color" content="#20332b" />
   <link rel="canonical" href="https://dmitriy-tyutyunik.com/sites/" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Local businesses, brought online" />
-  <meta property="og:description" content="What a modern one-page site could look like for Brooklyn shops: butchers, florists, salons, repair counters and more. Designed and built by Dmitriy Tyutyunik." />
+  <meta property="og:description" content="What a modern one-page site could look like for local businesses: butchers, florists, salons, repair counters and more. Designed and built by Dmitriy Tyutyunik." />
   <meta property="og:url" content="https://dmitriy-tyutyunik.com/sites/" />
   <meta property="og:image" content="https://dmitriy-tyutyunik.com/sites/img/{SITES[0][0]}.webp" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -105,9 +105,9 @@ page = f"""<!DOCTYPE html>
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
       <div class="wrap">
-        <p class="eyebrow">Website design · Brooklyn small businesses</p>
+        <p class="eyebrow">Website design · Small businesses</p>
         <h1 id="hero-title">Local businesses, <em>brought online.</em></h1>
-        <p class="lede">{count} neighborhood shops in Brooklyn{" (names left out)" if ANON else ""}, and what a modern one-page site for each could look like. Each one uses the shop's real hours, address and reviews, with one interactive piece that fits the business.</p>
+        <p class="lede">{count} neighborhood shops{" (names left out)" if ANON else ""}, and what a modern one-page site for each could look like. Each one uses the shop's real hours, address and reviews, with one interactive piece that fits the business.</p>
         <div class="hero-actions">
           <a class="btn btn-dark" href="#work">See the work <span aria-hidden="true">↓</span></a>
           <a class="btn btn-ghost" href="mailto:dmitriy.tyutyunik@gmail.com?subject=A%20website%20for%20my%20business">Want one for your business? <span aria-hidden="true">↗</span></a>
@@ -118,9 +118,9 @@ page = f"""<!DOCTYPE html>
     <section id="work" class="work" aria-labelledby="work-title">
       <div class="wrap">
         <div class="section-head">
-          <p class="section-kicker">Recent work</p>
+          <p class="section-kicker">Sample sites</p>
           <h2 id="work-title">Butchers, florists, salons and repair counters.</h2>
-          <p>Brighton Beach, Sheepshead Bay, Coney Island and Avenue U.{"" if ANON else " Every card opens the live site."}</p>
+          <p>{"One idea per shop." if ANON else "Every card opens a sample site I designed for that shop."}</p>
         </div>
         <ul class="grid" role="list">
 {chr(10).join(cards)}
