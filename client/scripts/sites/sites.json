@@ -158,5 +158,69 @@
     "area": "East New York",
     "signature": "A car dashboard that runs a self-test: tap a warning light to see what it can mean.",
     "generic": "Auto repair shop"
+  },
+  {
+    "slug": "familys-pierogi",
+    "name": "Family's Pierogi",
+    "kind": "Pierogi shop",
+    "area": "Greenpoint",
+    "signature": "Customers build a mixed order from the full pierogi list, and the page writes it as an email or text.",
+    "generic": "Pierogi shop"
+  },
+  {
+    "slug": "volumes-hair-salon",
+    "name": "Volume's Hair Salon",
+    "kind": "Hair salon",
+    "area": "Atlantic Avenue",
+    "signature": "Pick a texture, length and bundles, and the shop's prices add up as you go.",
+    "generic": "Hair salon"
+  },
+  {
+    "slug": "king-of-queens-laundromat",
+    "name": "King of Queens Laundromat",
+    "kind": "Laundromat",
+    "area": "Astoria",
+    "signature": "The price list rings up like a receipt, then turns into a pickup request.",
+    "generic": "Laundromat"
+  },
+  {
+    "slug": "lassen-hennigs",
+    "name": "Lassen & Hennigs",
+    "kind": "Deli and catering",
+    "area": "Brooklyn Heights",
+    "signature": "A catering planner: enter a headcount and ZIP code, and food, service and delivery add up.",
+    "generic": "Deli and catering"
+  },
+  {
+    "slug": "cozy-corner-realty",
+    "name": "Cozy Corner Realty",
+    "kind": "Real estate",
+    "area": "New Utrecht Avenue",
+    "signature": "Tap a street sign for buying, selling or off market, and it writes the note to the office.",
+    "generic": "Real estate office"
+  },
+  {
+    "slug": "ot-by-miriam",
+    "name": "Occupational Therapy by Miriam",
+    "kind": "Children's therapy",
+    "area": "Midwood and Queens",
+    "signature": "Parents tap the swings and climbing wall in a photo of the gym to see what is there.",
+    "generic": "Children's therapy"
+  },
+  {
+    "slug": "th-tax-solutions",
+    "name": "T&H Tax Solutions",
+    "kind": "Tax preparation",
+    "area": "Jackson Heights",
+    "signature": "A few taps build a personal list of what to bring, in English or Spanish, ready to print.",
+    "generic": "Tax office"
+  },
+  {
+    "slug": "nr-dental",
+    "name": "NR Dental",
+    "kind": "Dentist",
+    "area": "Hempstead",
+    "signature": "The whole page switches between English and Spanish, including the visit request it writes.",
+    "generic": "Dental office"
   }
 ]
