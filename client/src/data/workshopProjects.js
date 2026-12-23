@@ -31,7 +31,7 @@ export const WORKSHOP_PROJECTS = [
     id: "local-sites",
     title: "Local Business Websites",
     type: "Web design · Small businesses",
-    metric: "15 sample sites, one idea each",
+    metric: "20 sample sites, one idea each",
     description:
       "One-page sample sites designed around real local shops: a butcher's cut chart, a florist's bouquet builder, a phone repair teardown. Real hours and reviews, call and directions first, built for the phone.",
     href: "/sites/",

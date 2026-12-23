@@ -107,7 +107,7 @@ page = f"""<!DOCTYPE html>
       <div class="wrap">
         <p class="eyebrow">Website design · Small businesses</p>
         <h1 id="hero-title">Local businesses, <em>brought online.</em></h1>
-        <p class="lede">{count} neighborhood shops{" (names left out)" if ANON else ""}, and what a modern one-page site for each could look like. Each one uses the shop's real hours, address and reviews, with one interactive piece that fits the business.</p>
+        <p class="lede">{count} local businesses{" (names left out)" if ANON else ""}, and what a modern one-page site for each could look like. Each one is built from the business's own public details, with one interactive piece that fits it.</p>
         <div class="hero-actions">
           <a class="btn btn-dark" href="#work">See the work <span aria-hidden="true">↓</span></a>
           <a class="btn btn-ghost" href="mailto:dmitriy.tyutyunik@gmail.com?subject=A%20website%20for%20my%20business">Want one for your business? <span aria-hidden="true">↗</span></a>
@@ -119,8 +119,8 @@ page = f"""<!DOCTYPE html>
       <div class="wrap">
         <div class="section-head">
           <p class="section-kicker">Sample sites</p>
-          <h2 id="work-title">Butchers, florists, salons and repair counters.</h2>
-          <p>{"One idea per shop." if ANON else "Every card opens a sample site I designed for that shop."}</p>
+          <h2 id="work-title">Butchers, florists, salons, restaurants and repair shops.</h2>
+          <p>{"One idea per shop." if ANON else "Every card opens a sample site I designed for that business."}</p>
         </div>
         <ul class="grid" role="list">
 {chr(10).join(cards)}
@@ -138,7 +138,7 @@ page = f"""<!DOCTYPE html>
           <li><b>Only public facts.</b> Name, address, hours, phone and rating come from the shop's own listings. Nothing is invented, and prices are never guessed.</li>
           <li><b>One signature piece.</b> Each site has one interaction that fits the business, like a cut chart for a butcher or a bouquet builder for a florist.</li>
           <li><b>Call and directions first.</b> The buttons a customer needs are in the first screen, with a sticky call bar on phones and live open or closed status.</li>
-          <li><b>Labeled placeholders.</b> Photos are stock and marked as placeholders until the owner swaps in their own. English and Russian switch where the neighborhood calls for it.</li>
+          <li><b>Honest photos.</b> Photos come from the business's current website, or are stock marked as placeholders until the owner swaps in their own. English and Russian switch where the neighborhood calls for it.</li>
         </ul>
       </div>
     </section>

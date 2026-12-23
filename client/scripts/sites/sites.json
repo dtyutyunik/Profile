@@ -118,5 +118,45 @@
     "area": "Sheepshead Bay",
     "signature": "A clothing rack you can slide through, dress by dress.",
     "generic": "Evening wear boutique"
+  },
+  {
+    "slug": "thai-social",
+    "name": "Thai Social",
+    "kind": "Thai restaurant",
+    "area": "Oakland Gardens",
+    "signature": "The menu is a book you flip through, with a bookmark for each section and Order online inside.",
+    "generic": "Thai restaurant"
+  },
+  {
+    "slug": "alan-singer-dds",
+    "name": "Alan B. Singer, DDS",
+    "kind": "Dentist",
+    "area": "Gravesend",
+    "signature": "A tooth chart you tap: front teeth open cosmetic work, the gap opens implants, a cracked tooth brings up the emergency line.",
+    "generic": "Dental office"
+  },
+  {
+    "slug": "orquideas-beauty-salon",
+    "name": "Orquidea's Beauty Salon",
+    "kind": "Hair salon",
+    "area": "Crown Heights",
+    "signature": "The price list is a ring of hair swatches: tap one and its prices open.",
+    "generic": "Hair salon"
+  },
+  {
+    "slug": "the-urbane",
+    "name": "The Urbane",
+    "kind": "Event venue",
+    "area": "Beverley Road",
+    "signature": "The front doors swing open, then you walk through the house room by room.",
+    "generic": "Event venue"
+  },
+  {
+    "slug": "robel-sons-auto-repair",
+    "name": "Robel & Sons Auto Repair",
+    "kind": "Auto repair",
+    "area": "East New York",
+    "signature": "A car dashboard that runs a self-test: tap a warning light to see what it can mean.",
+    "generic": "Auto repair shop"
   }
 ]
