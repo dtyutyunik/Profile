@@ -26,6 +26,12 @@ function WorldHud({ destinations, activeDestination, onNavigate }) {
           {destination.navLabel}
         </button>
       ))}
+      <a className="nav-link" href="/sites/">
+        <span className="nav-symbol" aria-hidden="true">
+          ↗
+        </span>
+        Websites
+      </a>
     </nav>
   );
 }

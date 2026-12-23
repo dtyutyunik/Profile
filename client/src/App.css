@@ -61,7 +61,7 @@
 
 .hero-actions button,
 .hero-actions a,
-.quick-nav button,
+.quick-nav button, .quick-nav .nav-link,
 .detail-panel button {
   border: 0;
   border-radius: 999px;
@@ -89,7 +89,7 @@
 
 .hero-actions button:hover,
 .hero-actions a:hover,
-.quick-nav button:hover {
+.quick-nav button:hover, .quick-nav .nav-link:hover {
   transform: translateY(-2px);
 }
 
@@ -108,7 +108,7 @@
   backdrop-filter: blur(14px);
 }
 
-.quick-nav button {
+.quick-nav button, .quick-nav .nav-link {
   padding: 0.6rem 0.85rem;
   background: transparent;
   color: rgba(247, 244, 235, 0.72);
@@ -179,7 +179,7 @@
     border-radius: 1rem;
   }
 
-  .quick-nav button {
+  .quick-nav button, .quick-nav .nav-link {
     flex: 0 0 auto;
     padding: 0.55rem 0.7rem;
     font-size: 0.78rem;

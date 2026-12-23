@@ -180,6 +180,7 @@ function App() {
         >
           GitHub
         </a>
+        <a href="/sites/">Sample websites</a>
         <a
           href="https://www.linkedin.com/in/dmitriy-tyutyunik"
           target="_blank"

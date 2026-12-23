@@ -37,6 +37,9 @@ test("renders the portfolio shell and primary navigation", () => {
   expect(
     within(nav).getByRole("button", { name: /^publisher$/i }),
   ).toBeInTheDocument();
+  expect(
+    within(nav).getByRole("link", { name: /websites/i }),
+  ).toHaveAttribute("href", "/sites/");
 });
 
 test("opens destination details from quick navigation and closes them", async () => {

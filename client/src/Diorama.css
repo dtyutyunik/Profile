@@ -50,7 +50,7 @@
   box-shadow: 0 4px 20px #4b5c4110;
   backdrop-filter: blur(12px);
 }
-.quick-nav button {
+.quick-nav button, .quick-nav .nav-link {
   font-size: 10px;
   padding: 10px 13px;
   min-height: 40px;
@@ -519,7 +519,7 @@
     background: #f5ecd6ee;
     box-shadow: 0 8px 30px #37553720;
   }
-  .quick-nav button {
+  .quick-nav button, .quick-nav .nav-link {
     min-height: 48px;
     flex: 1;
     padding: 5px 3px;
@@ -1021,7 +1021,7 @@
 .hero-copy h1 em { color: #40572f; }
 .hero-actions a { color: #20332b; background: #f3eedb; padding: 10px 12px; border-radius: 6px; }
 .quick-nav { background: #f3eedb; }
-.quick-nav button, .nav-number, .nav-symbol { color: #263b30; }
+.quick-nav button, .quick-nav .nav-link, .nav-number, .nav-symbol { color: #263b30; }
 .quick-nav button[aria-current="true"] { color: #fff6df; }
 .quick-nav button[aria-current="true"] .nav-number,
 .quick-nav button[aria-current="true"] .nav-symbol { color: #fff6df; }
@@ -1418,3 +1418,7 @@
     transition: none;
   }
 }
+
+/* Link out of the island to the sample sites page */
+.quick-nav .nav-link { text-decoration: none; font-weight: 700; }
+.quick-nav .nav-link .nav-symbol { font-size: 12px; }
